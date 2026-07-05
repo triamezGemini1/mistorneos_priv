@@ -2,7 +2,7 @@
 -- Estructura: asociaciones (tipo_org=0) vs particulares (tipo_org=1)
 -- Ejecutar en phpMyAdmin con la BD correcta seleccionada:
 --   Beta: laestaci1_mistorneos_beta
---   Prod: laestaci1_mistorneos
+--   Prod: laestaci1_mistorneos_priv
 -- Después ejecutar: fix_cod_org_organizaciones_particulares.sql
 -- ============================================================
 

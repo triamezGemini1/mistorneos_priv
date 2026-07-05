@@ -40,7 +40,7 @@ Aplicación modular para la gestión de torneos de dominó: asociaciones, clubes
    ```
 
 3. **Configurar base de datos**
-   - Crear base de datos MySQL (ej. `mistorneos`)
+   - Crear base de datos MySQL: `mistorneos_priv`
    - Importar el esquema: `schema/schema.sql`
    - Migraciones adicionales en `sql/` según necesidad
 

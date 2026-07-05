@@ -5,7 +5,7 @@
 USE mistorneos;
 
 SET @col_exists = (SELECT COUNT(*) FROM information_schema.COLUMNS
-    WHERE TABLE_SCHEMA = 'mistorneos' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'is_active');
+    WHERE TABLE_SCHEMA = 'mistorneos_priv' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'is_active');
 SET @sql = IF(@col_exists = 0,
     'ALTER TABLE usuarios ADD COLUMN is_active TINYINT NOT NULL DEFAULT 1 COMMENT ''0=desactivado por admin, 1=activo''',
     'SELECT 1');

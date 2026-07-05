@@ -17,7 +17,7 @@ require_once __DIR__ . '/../vendor/autoload.php';
 
 // Cargar configuraci�n de testing
 $_ENV['APP_ENV'] = 'testing';
-$_ENV['DB_DATABASE'] = 'mistorneos_test';
+$_ENV['DB_DATABASE'] = 'mistorneos_priv_test';
 
 // Iniciar sesi�n para tests que la requieran
 if (session_status() === PHP_SESSION_NONE) {
@@ -34,7 +34,7 @@ function test_db_connection(): PDO
             "mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4",
             $_ENV['DB_HOST'] ?? 'localhost',
             $_ENV['DB_PORT'] ?? '3306',
-            $_ENV['DB_DATABASE'] ?? 'mistorneos_test'
+            $_ENV['DB_DATABASE'] ?? 'mistorneos_priv_test'
         );
         
         $pdo = new PDO(

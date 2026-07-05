@@ -5,13 +5,13 @@
 USE mistorneos;
 
 -- 1) Campos creado_por y fecha_creacion en usuarios
-SET @col = (SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = 'mistorneos' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'creado_por');
+SET @col = (SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = 'mistorneos_priv' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'creado_por');
 SET @sql = IF(@col = 0, 'ALTER TABLE usuarios ADD COLUMN creado_por INT NULL COMMENT ''ID del usuario que registró al jugador''', 'SELECT 1');
 PREPARE stmt FROM @sql;
 EXECUTE stmt;
 DEALLOCATE PREPARE stmt;
 
-SET @col2 = (SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = 'mistorneos' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'fecha_creacion');
+SET @col2 = (SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = 'mistorneos_priv' AND TABLE_NAME = 'usuarios' AND COLUMN_NAME = 'fecha_creacion');
 SET @sql2 = IF(@col2 = 0, 'ALTER TABLE usuarios ADD COLUMN fecha_creacion DATETIME NULL COMMENT ''Fecha/hora de registro del jugador''', 'SELECT 1');
 PREPARE stmt2 FROM @sql2;
 EXECUTE stmt2;

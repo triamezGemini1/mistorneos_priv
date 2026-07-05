@@ -8,7 +8,7 @@
  * Consultas pesadas deben usar LIMIT/índices en la capa de aplicación.
  *
  * Soporta dos conexiones:
- * - Principal (mistorneos): torneos, usuarios, inscripciones, resultados
+ * - Principal (mistorneos_priv): torneos, usuarios, inscripciones, resultados
  * - Secundaria (fvdadmin): datos de apoyo para búsquedas
  */
 if (!defined('APP_BOOTSTRAPPED')) {
@@ -58,11 +58,11 @@ class DB {
         } else {
             $host = Env::getDb('HOST') ?: ($cfg['host'] ?? 'localhost');
             $port = Env::getDb('PORT') ?: ($cfg['port'] ?? '3306');
-            $name = Env::getDb('DATABASE') ?: ($cfg['name'] ?? 'mistorneos_fvd');
+            $name = Env::getDb('DATABASE') ?: ($cfg['name'] ?? 'mistorneos_priv');
             $user = Env::getDb('USERNAME') ?: ($cfg['user'] ?? 'root');
             $pass = Env::getDb('PASSWORD') ?: ($cfg['pass'] ?? '');
             $charset = $cfg['charset'] ?? 'utf8mb4';
-            $dbLabel = 'mistorneos (principal)';
+            $dbLabel = 'mistorneos_priv (principal)';
         }
 
         $dsn = "mysql:host={$host};port={$port};dbname={$name};charset={$charset}";

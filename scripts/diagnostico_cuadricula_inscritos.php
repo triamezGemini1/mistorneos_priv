@@ -13,7 +13,7 @@ Env::load(__DIR__ . '/../.env');
 
 $host = Env::get('DB_HOST', 'localhost');
 $port = Env::get('DB_PORT', '3306');
-$name = Env::get('DB_DATABASE', 'mistorneos_fvd');
+$name = Env::get('DB_DATABASE', 'mistorneos_priv');
 $user = Env::get('DB_USERNAME', 'root');
 $pass = Env::get('DB_PASSWORD', '');
 

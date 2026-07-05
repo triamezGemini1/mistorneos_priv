@@ -14,7 +14,7 @@
 -- IMPORTANTE: Ejecutar este script ANTES de subir los archivos
 -- ============================================================
 
-USE laestaci1_mistorneos;
+USE laestaci1_mistorneos_priv;
 
 -- ============================================================
 -- 1. EVENTOS MASIVOS NACIONALES

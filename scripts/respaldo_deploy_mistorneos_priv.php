@@ -20,7 +20,7 @@ echo "=== RESPALDO Y PAQUETE mistorneos_priv ===\n\n";
 
 // 1) Dump BD local
 $sqlFile = $backupDir . '/mistorneos_local_' . $stamp . '.sql';
-$dbName = (string) Env::get('DB_DATABASE', 'mistorneos');
+$dbName = (string) Env::get('DB_DATABASE', 'mistorneos_priv');
 $dbUser = (string) Env::get('DB_USERNAME', 'root');
 $dbPass = (string) Env::get('DB_PASSWORD', '');
 $dbHost = (string) Env::get('DB_HOST', 'localhost');

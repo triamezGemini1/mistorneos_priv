@@ -40,7 +40,7 @@ try {
     echo "✅ Conexión a MySQL exitosa\n";
     
     // Verificar base de datos
-    $dbName = class_exists('Env') ? (Env::get('DB_DATABASE') ?: 'mistorneos_fvd') : 'mistorneos_fvd';
+    $dbName = class_exists('Env') ? (Env::get('DB_DATABASE') ?: 'mistorneos_priv') : 'mistorneos_priv';
     $stmt = $pdo->query("SHOW DATABASES LIKE " . $pdo->quote($dbName));
     if ($stmt->rowCount() > 0) {
         echo "✅ Base de datos '{$dbName}' existe\n";
