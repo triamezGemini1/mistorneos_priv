@@ -73,13 +73,13 @@ $productName = class_exists('Branding', false) ? Branding::siteName() : 'MisTorn
             <div class="col-md-4 col-sm-6 col-12">
                 <div class="stat-card info">
                     <h3 class="mb-1"><?= number_format($stats['total_entidades'] ?? 0) ?></h3>
-                    <p class="mb-0"><i class="fas fa-map-marked-alt me-1"></i>Asociaciones</p>
+                    <p class="mb-0"><i class="fas fa-map-marked-alt me-1"></i>Clubes afiliados</p>
                 </div>
             </div>
             <div class="col-md-4 col-sm-12">
                 <div class="stat-card info">
                     <h3 class="mb-1"><?= number_format($stats['total_admin_clubs'] ?? 0) ?></h3>
-                    <p class="mb-0"><i class="fas fa-user-shield me-1"></i>Admin organización</p>
+                    <p class="mb-0"><i class="fas fa-user-shield me-1"></i>Administradores afiliados</p>
                 </div>
             </div>
         </div>

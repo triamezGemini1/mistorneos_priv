@@ -60,7 +60,7 @@ final class FederacionDashboardStatsService
                 'hint' => 'Estatus activo',
             ],
             [
-                'label' => 'Asociaciones',
+                'label' => 'Clubes afiliados',
                 'value' => $this->formatNumber($asociaciones),
                 'hint' => $asocHint,
             ],

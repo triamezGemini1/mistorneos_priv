@@ -111,7 +111,7 @@ $athletes_by_club = $athletes_by_club ?? [];
                 <div class="d-flex flex-column align-items-start">
                     <div class="w-100">
                         <h3 class="mb-1"><?= number_format($stats['total_admin_clubs'] ?? 0) ?></h3>
-                        <p class="mb-0"><i class="fas fa-user-shield me-1"></i>Admin Organización</p>
+                        <p class="mb-0"><i class="fas fa-user-shield me-1"></i>Administradores afiliados</p>
                     </div>
                 </div>
             </div>

@@ -158,7 +158,7 @@ try {
         <div class="card text-center bg-primary text-white">
             <div class="card-body">
                 <h2 class="mb-0"><?= number_format($entidad_stats['total_admin_clubs']) ?></h2>
-                <small>Admin. organizaciones</small>
+                <small>Administradores afiliados</small>
             </div>
         </div>
     </div>

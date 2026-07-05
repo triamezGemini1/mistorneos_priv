@@ -485,7 +485,7 @@ function getModalidadLabel($modalidad) {
                 <div class="card border-success">
                     <div class="card-body text-center">
                         <h3 class="text-success mb-0"><?= number_format($stats['total_admin_clubs'] ?? 0) ?></h3>
-                        <p class="text-muted mb-0">Admin. de organización</p>
+                        <p class="text-muted mb-0">Administradores afiliados</p>
                     </div>
                 </div>
             </div>

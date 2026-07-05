@@ -660,7 +660,7 @@ if (isset($_GET['ajax']) && $_GET['ajax'] === 'deuda') {
                 <div class="card border-warning">
                     <div class="card-body text-center">
                         <h3 class="text-warning mb-0"><?= number_format($detailed_stats['total_admin_clubs'] ?? 0) ?></h3>
-                        <p class="text-muted mb-0">Admin. de organización</p>
+                        <p class="text-muted mb-0">Administradores afiliados</p>
                     </div>
                 </div>
             </div>

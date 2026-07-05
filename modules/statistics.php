@@ -94,7 +94,7 @@ try {
                 <div class="card border-warning">
                     <div class="card-body text-center">
                         <h2 class="text-warning mb-0"><?= number_format($stats['total_admin_clubs'] ?? 0) ?></h2>
-                        <p class="text-muted mb-0">Admin. de organización</p>
+                        <p class="text-muted mb-0">Administradores afiliados</p>
                     </div>
                 </div>
             </div>
@@ -116,10 +116,10 @@ try {
             </div>
         </div>
 
-        <!-- Estadísticas por Administrador de organización -->
+        <!-- Estadísticas por administradores afiliados -->
         <div class="card mb-4">
             <div class="card-header bg-dark text-white">
-                <h5 class="mb-0"><i class="fas fa-user-tie me-2"></i>Estadísticas por Administrador de organización</h5>
+                <h5 class="mb-0"><i class="fas fa-user-tie me-2"></i>Estadísticas por administradores afiliados</h5>
             </div>
             <div class="card-body">
                 <?php if (empty($stats['admins_by_club'])): ?>
