@@ -1,0 +1,112 @@
+/**
+ * Dashboard Inicio — administrador general (MisTorneos ASOC).
+ */
+
+body.admin-general-home-page.bg-light {
+  background-color: #00D0FA !important;
+}
+
+body.admin-general-home-page #page-content-wrapper {
+  background-color: #00D0FA !important;
+}
+
+body.admin-general-home-page main.container-fluid {
+  background-color: transparent;
+}
+
+.admin-general-home {
+  width: 80%;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 991.98px) {
+  .admin-general-home {
+    width: 94%;
+    max-width: 94%;
+  }
+}
+
+.admin-general-home-intro {
+  background: #fff;
+  border: 1px solid rgba(14, 134, 169, 0.2);
+  border-left: 4px solid #0e86a9;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(14, 134, 169, 0.08);
+}
+
+.admin-general-home-intro__title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #0e86a9;
+  margin-bottom: 0.35rem;
+}
+
+.admin-general-home-intro__scope {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.admin-general-home-intro__text {
+  font-size: 0.72rem;
+  color: #4b5563;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+.admin-general-home-toolbar {
+  font-size: 0.72rem;
+}
+
+.admin-general-home-toolbar .badge {
+  font-size: 0.8em;
+}
+
+.admin-general-stats-block__title {
+  font-size: 1.064rem;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+/* Gadgets de estadísticas (−20% respecto al tamaño ampliado del dashboard home) */
+body.page-home .stat-card {
+  padding: 1.96rem;
+}
+
+body.page-home .stat-card::after {
+  width: 134px;
+  height: 134px;
+  top: -16px;
+  right: -16px;
+}
+
+body.page-home .stat-card h3 {
+  font-size: 2.52rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+body.page-home .stat-card p {
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+body.page-home .stat-card p i {
+  font-weight: 700;
+}
+
+body.page-home .stat-card:hover {
+  transform: translateY(-5px);
+}
+
+body.page-home .admin-general-home .row.g-3,
+body.page-home .row.g-3 {
+  --bs-gutter-y: 1rem;
+  --bs-gutter-x: 1rem;
+}

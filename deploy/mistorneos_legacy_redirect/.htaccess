@@ -1,0 +1,12 @@
+# Redirigir instalación antigua /mistorneos → /mistorneos_priv
+# Colocar este archivo como .htaccess en html_public/mistorneos/ (carpeta vieja)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /mistorneos/
+
+    # /mistorneos/public/login.php → /mistorneos_priv/login.php
+    RewriteRule ^public/(.*)$ /mistorneos_priv/$1 [R=301,L]
+
+    # Cualquier otra ruta bajo /mistorneos/
+    RewriteRule ^(.*)$ /mistorneos_priv/$1 [R=301,L]
+</IfModule>

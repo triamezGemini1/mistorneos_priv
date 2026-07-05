@@ -1,0 +1,30 @@
+.env
+.env.local
+.env.*.local
+/vendor/
+
+# Subidas y caché local (no versionar)
+/upload/
+/uploads/
+/storage/cache/
+
+# Volcados de BD locales
+/database/*.sql
+/storage/backups/
+*.sql.gz
+
+# IDE / SO
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Paquetes de despliegue locales (no versionar)
+*.zip
+parche_*.zip
+mistorneos_*.zip
+estructura_*.zip
+hotfix_*.zip
+
+# Dependencias Node (si aplica)
+/node_modules/
